@@ -50,8 +50,8 @@ using .Inference
 include("variational/VariationalInference.jl")
 using .Variational
 
-include("optimisation/Optimisation.jl")
-using .Optimisation
+# include("optimisation/Optimisation.jl")
+# using .Optimisation
 
 ###########
 # Exports #
@@ -147,12 +147,12 @@ export
     conditioned,
     fix,
     unfix,
-    OrderedDict, # OrderedCollections
-    # Point estimates - Turing.Optimisation
-    # The MAP and MLE exports are only needed for the Optim.jl interface.
-    maximum_a_posteriori,
-    maximum_likelihood,
-    MAP,
-    MLE
+    OrderedDict # OrderedCollections
+    # # Point estimates - Turing.Optimisation
+    # # The MAP and MLE exports are only needed for the Optim.jl interface.
+    # maximum_a_posteriori,
+    # maximum_likelihood,
+    # MAP,
+    # MLE
 
 end
